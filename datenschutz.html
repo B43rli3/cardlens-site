@@ -21,7 +21,7 @@
     </header>
 
     <h1>Datenschutzerklärung</h1>
-    <p class="lead">Diese Erklärung gilt für die iOS-App CardLens und für den Abruf dieser Support-Website. Stand: 24.&nbsp;Oktober 2026.</p>
+    <p class="lead">Diese Erklärung gilt für die iOS-App CardLens und für den Abruf dieser Support-Website. Stand: 30.&nbsp;Dezember 2026.</p>
 
     <h2>1. Verantwortlicher</h2>
     <p>Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
@@ -50,6 +50,10 @@
     <p>Genutzt werden <code>api.tcgdex.net</code> und <code>assets.tcgdex.net</code>. Darüber lädt die App Kartensuche, Setinformationen, öffentliche Kartenbilder, Preisangaben und bei einem Export die dafür nötigen Kartendaten.</p>
     <p>Übertragen werden die für die Abfrage nötigen Angaben, zum Beispiel ein Suchbegriff, eine Karten-ID, eine Set-Angabe, eine Sammlernummer oder ein Filter wie Kategorie oder Seltenheit. Es wird kein Benutzerkonto und kein Kamerabild mitgeschickt. Bei jeder Verbindung können technische Verbindungsdaten anfallen, insbesondere die IP-Adresse und Angaben, die das System in einer normalen Anfrage mitschickt.</p>
     <p>Die Datenschutzerklärung von TCGdex beschreibt vor allem die Website tcgdex.net: <a href="https://www.tcgdex.net/privacy-policy">https://www.tcgdex.net/privacy-policy</a>. Sie spricht von datensparsamer Verarbeitung und von nicht personenbezogenen Analysedaten dieser Website. Öffentlich ist nicht geklärt, ob das vollständig für <code>api.tcgdex.net</code> und <code>assets.tcgdex.net</code> gilt. Ebenso offen ist, ob IP-Adressen, der User-Agent, vollständige Anfrageadressen oder Suchparameter in Server-, Proxy-, CDN- oder Sicherheitsprotokollen gespeichert werden, welche Fristen dafür gelten und ob API-Anfragen statistisch ausgewertet werden. Das stellen wir nicht als nachgewiesene Speicherung dar. Wir behaupten auch nicht, dass diese Angaben garantiert ungespeichert bleiben oder dass daraus ein persönlicher Suchverlauf entsteht.</p>
+    <p>Öffnest du eine Sammlung, eine Wunschliste oder eine Erweiterung, lädt die App die Preise aller Karten darin. Dafür sendet sie die Karten-IDs einzeln an TCGdex.</p>
+
+    <h3>Widgets</h3>
+    <p>Ab Version 1.1 kannst du Widgets auf den Home-Bildschirm oder den Sperrbildschirm legen. Widgets, die einen Preis oder Wert zeigen, laden die Preise selbst von TCGdex, auch wenn CardLens nicht geöffnet ist. Dafür senden sie die Karten-IDs der gezeigten Liste oder Erweiterung einzeln an TCGdex, in der Regel mehrmals am Tag. Den genauen Zeitpunkt bestimmt iOS. Entfernst du das Widget, enden diese Abrufe. Widgets ohne Preis oder Wert stellen keine Verbindung her.</p>
 
     <h3>Cardmarket</h3>
     <p>Die in der App gezeigten Preisfelder stammen aus der Antwort von TCGdex. CardLens ruft keine Cardmarket-API auf. Erst wenn du einen Kauflink öffnest, verlässt du die App. Danach gelten die Datenschutzbestimmungen von Cardmarket. Der Link enthält die Produktangabe oder den Suchbegriff der Karte und die Sprache, keine Nutzerkennung.</p>
@@ -67,9 +71,10 @@
       <li>Wunschlisten, optionales Cover und Preisalarme (Wants)</li>
       <li>Collections: Sammlungen, Erweiterungsfortschritt und optionales Cover</li>
       <li>Scan-Verlauf und zwischengespeicherte Kartenvorschaubilder</li>
+      <li>Daten für Widgets: Namen und Karten deiner Listen, Set-Fortschritt und zuletzt geladene Preise</li>
       <li>App-Einstellungen</li>
     </ul>
-    <p>Decks, Wunschlisten und Sammlungen bleiben auf dem Gerät. CardLens überträgt diese Listen nicht automatisch als Ganzes an TCGdex. Für eine einzelne Karte, etwa bei einer Suche oder Preisabfrage, kann die zugehörige Karten-ID oder ein Suchbegriff gesendet werden.</p>
+    <p>Decks, Wunschlisten und Sammlungen bleiben auf dem Gerät. CardLens überträgt diese Listen nicht automatisch als Ganzes an TCGdex. Für eine einzelne Karte, etwa bei einer Suche oder Preisabfrage, kann die zugehörige Karten-ID oder ein Suchbegriff gesendet werden. Beim Öffnen einer Liste und durch Preis-Widgets geschieht das einzeln für alle Karten der Liste, siehe Abschnitt 5.</p>
     <p>CardLens speichert den Beginn der Testphase nicht in der Keychain und nicht als eigenen Fristenzähler ab dem ersten App-Start.</p>
     <p>Beim Deinstallieren der App werden die im App-Container gespeicherten Daten grundsätzlich entfernt. Eine vorhandene iOS-Gerätesicherung, zum Beispiel über iCloud, kann davon getrennt weiterbestehen. Ob die kostenlose Testphase schon genutzt wurde und ob die App dauerhaft freigeschaltet ist, verwaltet Apple über den Kauf. Eine Neuinstallation startet deshalb nicht automatisch eine neue Testphase.</p>
 
@@ -110,14 +115,14 @@
     <p>Datenschutzfragen kannst du an <a href="mailto:support.cardlens@gmail.com">support.cardlens@gmail.com</a> richten. Für einen Verantwortlichen in Sachsen ist die zuständige Aufsichtsbehörde nach derzeitigem Stand die Sächsische Datenschutz- und Transparenzbeauftragte, Devrientstraße&nbsp;5, 01067&nbsp;Dresden, <a href="https://www.saechsdsb.de/">www.saechsdsb.de</a>. Ist die Tätigkeit anders organisiert, kann eine andere Behörde zuständig sein.</p>
 
     <h2>15. Änderungen</h2>
-    <p>Diese Datenschutzerklärung kann bei neuen Funktionen angepasst werden. Die Fassung vom 24.&nbsp;Oktober 2026 ersetzt die Erklärung vom September 2026, insbesondere die Angaben zur Testphase. Wesentliche Änderungen werden auf dieser Seite veröffentlicht.</p>
+    <p>Diese Datenschutzerklärung kann bei neuen Funktionen angepasst werden. Die Fassung vom 24.&nbsp;Oktober 2026 ersetzt die Erklärung vom September 2026, insbesondere die Angaben zur Testphase. Die Fassung vom 30.&nbsp;Dezember 2026 ergänzt die Widgets und beschreibt genauer, wann Karten-IDs an TCGdex gesendet werden. Wesentliche Änderungen werden auf dieser Seite veröffentlicht.</p>
 
     <h2>16. Diese Website</h2>
     <p>Diese Support-Seiten werden mit GitHub Pages bereitgestellt. Beim Abruf können technische Verbindungsdaten, insbesondere die IP-Adresse, durch GitHub verarbeitet werden. Einzelheiten stehen in der Datenschutzerklärung von GitHub: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. Eine Speicherfrist dafür legen wir nicht fest und geben sie nicht als eigene Zusage an.</p>
     <p>Der Besuch dieser Website ist von der Verarbeitung in der iOS-App getrennt. Die App überträgt deine Sammlungen nicht an diese Website.</p>
 
     <h2>17. Stand</h2>
-    <p>Diese Datenschutzerklärung gilt für CardLens. Stand: 24.&nbsp;Oktober 2026.</p>
+    <p>Diese Datenschutzerklärung gilt für CardLens. Stand: 30.&nbsp;Dezember 2026.</p>
 
     <footer>
       <p><a href="index.html">Zurück zum Support</a></p>
